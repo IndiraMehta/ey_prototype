@@ -1,0 +1,13 @@
+pandas
+numpy
+requests
+rapidfuzz
+usaddress
+# scourgify
+pdfplumber
+pytesseract
+opencv-python
+pdf2image
+beautifulsoup4
+panel
+unaddress
